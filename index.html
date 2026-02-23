@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eva Noir — Epic Fantasy Author | The Warrior Prince Saga</title>
+  <meta name="description" content="Eva Noir writes epic fantasy steeped in political intrigue, family betrayal, and the brutal cost of power. Explore writing tools, maps, and guides from the Kingdom of Valdrath.">
+  <meta name="keywords" content="Eva Noir, fantasy author, Kingdom of Valdrath, Warrior Prince Saga, epic fantasy, worldbuilding, writing tools">
+  <meta name="author" content="Eva Noir">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Eva Noir — Epic Fantasy Author">
+  <meta property="og:description" content="Writing tools, maps, and guides from the creator of The Warrior Prince Saga. Explore the Kingdom of Valdrath.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tijo45.github.io/eva-noir-store/">
+  <meta property="og:image" content="https://tijo45.github.io/eva-noir-store/og-image.jpg">
+  <meta property="og:site_name" content="Eva Noir">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Eva Noir — Epic Fantasy Author">
+  <meta name="twitter:description" content="Writing tools, maps, and guides from the creator of The Warrior Prince Saga.">
+  <meta name="twitter:creator" content="@EvaNoir_Author">
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗡️</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0a0e1a;
+      --navy-light: #111730;
+      --navy-mid: #1a2040;
+      --gold: #c9a84c;
+      --gold-light: #e6c66e;
+      --gold-dim: #8a7230;
+      --cream: #f0e6d0;
+      --cream-dim: #b8a88a;
+      --white: #f5f0e8;
+      --red-accent: #8b2020;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      background: var(--navy);
+      color: var(--cream);
+      line-height: 1.7;
+      font-size: 18px;
+    }
+
+    /* ---- NAV ---- */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(10, 14, 26, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+    nav .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.8rem 2rem;
+    }
+    nav .logo {
+      font-family: 'Cinzel', serif;
+      font-size: 1.4rem;
+      color: var(--gold);
+      text-decoration: none;
+      letter-spacing: 3px;
+    }
+    nav .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+    nav .nav-links a {
+      color: var(--cream-dim);
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      transition: color 0.3s;
+    }
+    nav .nav-links a:hover { color: var(--gold); }
+
+    .hamburger { display: none; background: none; border: none; color: var(--gold); font-size: 1.5rem; cursor: pointer; }
+
+    /* ---- HERO ---- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 6rem 2rem 4rem;
+      background: linear-gradient(180deg, var(--navy) 0%, var(--navy-light) 50%, var(--navy) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: radial-gradient(ellipse at center, rgba(201,168,76,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 4rem;
+      color: var(--gold);
+      letter-spacing: 6px;
+      margin-bottom: 1rem;
+      text-shadow: 0 0 40px rgba(201,168,76,0.3);
+    }
+    .hero .tagline {
+      font-size: 1.4rem;
+      font-style: italic;
+      color: var(--cream-dim);
+      max-width: 600px;
+      margin-bottom: 2rem;
+    }
+    .hero .subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      color: var(--gold-dim);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 3rem;
+    }
+    .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+
+    /* ---- BUTTONS ---- */
+    .btn {
+      display: inline-block;
+      padding: 0.9rem 2.2rem;
+      font-family: 'Cinzel', serif;
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+      text-decoration: none;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+      border: 2px solid var(--gold);
+    }
+    .btn-gold:hover {
+      background: var(--gold-light);
+      box-shadow: 0 0 20px rgba(201,168,76,0.4);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--gold);
+      border: 2px solid var(--gold);
+    }
+    .btn-outline:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .btn-amazon {
+      background: #ff9900;
+      color: #111;
+      border: 2px solid #ff9900;
+    }
+    .btn-amazon:hover {
+      background: #ffad33;
+      box-shadow: 0 0 15px rgba(255,153,0,0.4);
+    }
+    .btn-sm {
+      padding: 0.6rem 1.4rem;
+      font-size: 0.8rem;
+    }
+    .btn-free {
+      background: var(--red-accent);
+      color: var(--cream);
+      border: 2px solid var(--red-accent);
+    }
+    .btn-free:hover {
+      background: #a52a2a;
+    }
+
+    /* ---- SECTIONS ---- */
+    section { padding: 5rem 2rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: 2.4rem;
+      color: var(--gold);
+      text-align: center;
+      margin-bottom: 0.5rem;
+      letter-spacing: 3px;
+    }
+    .section-subtitle {
+      text-align: center;
+      color: var(--cream-dim);
+      font-style: italic;
+      font-size: 1.1rem;
+      margin-bottom: 3rem;
+    }
+    .divider {
+      width: 80px;
+      height: 2px;
+      background: var(--gold);
+      margin: 1rem auto 2rem;
+    }
+
+    /* ---- BOOKS (Amazon) ---- */
+    #books { background: var(--navy-light); }
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .book-card {
+      background: var(--navy-mid);
+      border: 1px solid var(--gold-dim);
+      border-radius: 4px;
+      padding: 2.5rem;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .book-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(201,168,76,0.15);
+    }
+    .book-card h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold);
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+    .book-card .series {
+      font-style: italic;
+      color: var(--cream-dim);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+    .book-card p {
+      color: var(--cream);
+      margin-bottom: 1.5rem;
+      font-size: 1rem;
+    }
+
+    /* ---- PRODUCTS ---- */
+    #products { background: var(--navy); }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+    .product-card {
+      background: var(--navy-light);
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 4px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      box-shadow: 0 8px 30px rgba(201,168,76,0.1);
+    }
+    .product-card .badge {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 0.25rem 0.8rem;
+      font-size: 0.75rem;
+      font-family: 'Cinzel', serif;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-radius: 2px;
+      margin-bottom: 1rem;
+    }
+    .badge-free { background: var(--red-accent); color: var(--cream); }
+    .badge-popular { background: var(--gold); color: var(--navy); }
+    .badge-new { background: #2a5a3a; color: var(--cream); }
+
+    .product-card h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+    }
+    .product-card .desc {
+      color: var(--cream);
+      flex: 1;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+    .product-card .features {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+    .product-card .features li {
+      color: var(--cream-dim);
+      font-size: 0.9rem;
+      padding: 0.2rem 0;
+    }
+    .product-card .features li::before {
+      content: '✦ ';
+      color: var(--gold);
+    }
+    .product-card .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: auto;
+    }
+    .product-card .price {
+      font-family: 'Cinzel', serif;
+      font-size: 1.6rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* ---- FREE SAMPLE ---- */
+    #sample { background: var(--navy-light); }
+    .sample-box {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 3rem;
+      border: 2px solid var(--gold-dim);
+      border-radius: 4px;
+      background: var(--navy-mid);
+    }
+    .sample-box h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold);
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+    }
+    .sample-box p { margin-bottom: 1.5rem; color: var(--cream); }
+    .sample-box .coming { color: var(--cream-dim); font-style: italic; font-size: 0.9rem; margin-top: 1rem; }
+
+    /* ---- ABOUT ---- */
+    #about { background: var(--navy); }
+    .about-content {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .about-content .bio {
+      font-size: 1.1rem;
+      line-height: 1.9;
+      margin-bottom: 2rem;
+    }
+    .about-content blockquote {
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--gold-light);
+      border-left: 3px solid var(--gold);
+      padding-left: 1.5rem;
+      margin: 2rem auto;
+      max-width: 600px;
+      text-align: left;
+    }
+
+    /* ---- NEWSLETTER ---- */
+    #newsletter { background: var(--navy-light); }
+    .newsletter-box {
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .newsletter-box p { margin-bottom: 1.5rem; }
+    .email-form {
+      display: flex;
+      gap: 0.5rem;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    .email-form input[type="email"] {
+      flex: 1;
+      padding: 0.9rem 1.2rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      background: var(--navy-mid);
+      border: 1px solid var(--gold-dim);
+      color: var(--cream);
+      border-radius: 2px;
+      outline: none;
+    }
+    .email-form input[type="email"]::placeholder { color: var(--cream-dim); }
+    .email-form input[type="email"]:focus { border-color: var(--gold); }
+
+    /* ---- FOOTER ---- */
+    footer {
+      text-align: center;
+      padding: 3rem 2rem;
+      border-top: 1px solid var(--gold-dim);
+      color: var(--cream-dim);
+      font-size: 0.9rem;
+      background: var(--navy);
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { color: var(--gold-light); }
+    footer .footer-links { margin-bottom: 1rem; }
+    footer .footer-links a { margin: 0 0.75rem; }
+
+    /* ---- RESPONSIVE ---- */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.4rem; letter-spacing: 3px; }
+      .hero .tagline { font-size: 1.1rem; }
+      .section-title { font-size: 1.8rem; }
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      nav.open .nav-links {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(10, 14, 26, 0.98);
+        padding: 1rem 2rem;
+        border-bottom: 1px solid var(--gold-dim);
+      }
+      .products-grid { grid-template-columns: 1fr; }
+      .books-grid { grid-template-columns: 1fr; }
+      .email-form { flex-direction: column; }
+      section { padding: 3rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">Eva Noir</a>
+    <button class="hamburger" onclick="this.closest('nav').classList.toggle('open')" aria-label="Menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="#books">Books</a></li>
+      <li><a href="#products">Writing Tools</a></li>
+      <li><a href="#sample">Free Sample</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#newsletter">Newsletter</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Eva Noir</h1>
+  <p class="subtitle">Epic Fantasy Author</p>
+  <p class="tagline">"The most dangerous battlefields are throne rooms and family dinners."</p>
+  <div class="hero-buttons">
+    <a href="#books" class="btn btn-gold">Read the Saga</a>
+    <a href="#products" class="btn btn-outline">Writing Tools</a>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section id="books">
+  <div class="container">
+    <h2 class="section-title">The Warrior Prince Saga</h2>
+    <div class="divider"></div>
+    <p class="section-subtitle">The Kingdom of Valdrath — A seven-book epic of succession, conspiracy, and redemption</p>
+
+    <div class="books-grid">
+      <div class="book-card">
+        <h3>The Kingdom of Valdrath</h3>
+        <p class="series">The Warrior Prince Saga · Book 1</p>
+        <p>When an exiled prince is dragged back to court after his brother's murder, he discovers the rot runs deeper than any single crime.</p>
+        <a href="https://www.amazon.com/dp/B0GKXNCCXD" target="_blank" rel="noopener" class="btn btn-amazon btn-sm">Read on Amazon</a>
+      </div>
+      <div class="book-card">
+        <h3>The Kingdom of Valdrath</h3>
+        <p class="series">The Warrior Prince Saga · Book 2</p>
+        <p>The succession fractures into chaos. Every crown comes with blood on it and every act of mercy carries consequences.</p>
+        <a href="https://www.amazon.com/dp/B0GL3YQFKS" target="_blank" rel="noopener" class="btn btn-amazon btn-sm">Read on Amazon</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="container">
+    <h2 class="section-title">Writing Tools & Guides</h2>
+    <div class="divider"></div>
+    <p class="section-subtitle">The same tools and systems used to build the Kingdom of Valdrath</p>
+
+    <div class="products-grid">
+
+      <!-- Product 1: FREE -->
+      <div class="product-card">
+        <span class="badge badge-free">Free</span>
+        <h3>Fantasy Author's Writing Schedule Template</h3>
+        <p class="desc">Transform your writing from sporadic hobby to consistent craft. The proven template used to write 8 fantasy novels.</p>
+        <ul class="features">
+          <li>Daily, weekly & monthly writing goals</li>
+          <li>Scene-by-scene planning sheets</li>
+          <li>Progress monitoring charts</li>
+        </ul>
+        <div class="price-row">
+          <span class="price">FREE</span>
+          <a href="https://stockwise6.gumroad.com/l/writing-schedule" target="_blank" rel="noopener" class="btn btn-free btn-sm">Download Free</a>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <span class="badge badge-popular">Popular</span>
+        <h3>Complete Fantasy Character Development Toolkit</h3>
+        <p class="desc">Create unforgettable characters with 50+ development prompts, tracking sheets, and fantasy-specific elements.</p>
+        <ul class="features">
+          <li>50+ character development prompts</li>
+          <li>Relationship mapping tools</li>
+          <li>Magic system integration guides</li>
+        </ul>
+        <div class="price-row">
+          <span class="price">$1.99</span>
+          <a href="https://stockwise6.gumroad.com/l/character-toolkit" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Buy on Gumroad</a>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <span class="badge badge-new">New</span>
+        <h3>Master Worldbuilding Database</h3>
+        <p class="desc">The exact database system used to maintain consistency across 8 interconnected fantasy novels.</p>
+        <ul class="features">
+          <li>Complete world organization system</li>
+          <li>Multi-book series management</li>
+          <li>Quick reference & fact-checking tools</li>
+        </ul>
+        <div class="price-row">
+          <span class="price">$4.99</span>
+          <a href="https://stockwise6.gumroad.com/l/worldbuilding-db" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Buy on Gumroad</a>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <h3>Kingdom of Valdrath Map Collection</h3>
+        <p class="desc">Stunning professionally designed maps and worldbuilding materials. Print-ready at multiple sizes.</p>
+        <ul class="features">
+          <li>High-res kingdom overview + regional maps</li>
+          <li>City layouts & trade routes</li>
+          <li>Creator commentary & unreleased locations</li>
+        </ul>
+        <div class="price-row">
+          <span class="price">$4.99</span>
+          <a href="https://stockwise6.gumroad.com/l/valdrath-maps" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Buy on Gumroad</a>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <span class="badge badge-popular">Best Seller</span>
+        <h3>100K Words in 30 Days</h3>
+        <p class="desc">Write a full-length fantasy novel in 30 days using the proven speed writing system behind multiple 100K+ word novels.</p>
+        <ul class="features">
+          <li>Complete speed writing system</li>
+          <li>Beat-by-beat 4-week action plan</li>
+          <li>Sprint templates & emergency plot fixes</li>
+        </ul>
+        <div class="price-row">
+          <span class="price">$9.99</span>
+          <a href="https://stockwise6.gumroad.com/l/100k-words" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Buy on Gumroad</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FREE SAMPLE -->
+<section id="sample">
+  <div class="container">
+    <h2 class="section-title">Free Sample</h2>
+    <div class="divider"></div>
+    <div class="sample-box">
+      <h3>🗡️ Taste the Kingdom of Valdrath</h3>
+      <p>Download a free excerpt from <em>The Warrior Prince Saga</em> — meet Cassian, explore the court, and discover why every crown in Valdrath comes with blood on it.</p>
+      <a href="#newsletter" class="btn btn-gold">Get the Free Sample</a>
+      <p class="coming">Sign up below to receive the sample PDF when it's ready.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">About Eva Noir</h2>
+    <div class="divider"></div>
+    <div class="about-content">
+      <p class="bio">
+        Eva Noir writes epic fantasy that asks uncomfortable questions about power, family, and the lies kingdoms tell themselves to survive. Her debut series, <em>The Warrior Prince Saga</em>, is a seven-book epic following the Valdrath brothers as they navigate conspiracy, civil war, and the slow unraveling of a warrior culture that has become its own worst enemy.
+      </p>
+      <p class="bio">
+        Her work occupies the space between grimdark and hopeful fantasy — her worlds are brutal, her politics are ruthless, but her characters still reach for something better, even when it costs them everything. The series has drawn comparisons to George R.R. Martin's dynastic intrigue, Joe Abercrombie's morally grey protagonists, and Katherine Addison's explorations of reluctant rulers.
+      </p>
+      <p class="bio">
+        Before building fictional kingdoms, Eva spent years studying the rise and fall of real ones — the Plantagenets, the Borgias, the Ottoman succession wars — looking for the human stories hidden inside political machinery. That obsession with the personal cost of power drives every page of <em>The Warrior Prince Saga</em>.
+      </p>
+      <blockquote>
+        "I write fantasy not to escape reality, but to understand it better. In made-up kingdoms, we can explore real truths about power, love, and the prices we pay for both."
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter">
+  <div class="container">
+    <h2 class="section-title">Enter the Kingdom</h2>
+    <div class="divider"></div>
+    <div class="newsletter-box">
+      <p>Get exclusive Valdrath lore, writing tips, free samples, and early access to new releases. No spam — just shadows and stories.</p>
+      <form class="email-form" onsubmit="event.preventDefault(); this.innerHTML='<p style=\'color:var(--gold);font-style:italic;\'>Thank you! You\'ll hear from us soon. ✦</p>';">
+        <input type="email" placeholder="your.email@example.com" required aria-label="Email address">
+        <button type="submit" class="btn btn-gold btn-sm">Subscribe</button>
+      </form>
+      <p style="margin-top:1rem; font-size:0.85rem; color:var(--cream-dim); font-style:italic;">Newsletter coming soon via Substack</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-links">
+    <a href="https://www.amazon.com/dp/B0GKXNCCXD" target="_blank" rel="noopener">Amazon</a>
+    <a href="https://stockwise6.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+    <a href="https://bookcreed.com" target="_blank" rel="noopener">bookcreed.com</a>
+    <a href="https://twitter.com/EvaNoir_Author" target="_blank" rel="noopener">Twitter</a>
+  </div>
+  <p>&copy; 2026 Eva Noir. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
